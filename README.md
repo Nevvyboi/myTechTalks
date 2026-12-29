@@ -42,7 +42,7 @@ My talks are built around a live demo, and every one of them comes with a public
 <table>
   <tr>
     <td width="33%" valign="top"><img src="assets/photos/sentivest-1.jpg" alt="Nevin presenting SentiVest at the Investec developer meetup"><br><sub>SentiVest, Investec, March 2026</sub></td>
-    <td width="33%" valign="top"><img src="assets/photos/jozijug-1.jpg" alt="Nevin presenting One Prompt. Many Workers. at Jozi-JUG"><br><sub>One Prompt. Many Workers., Jozi-JUG, August 2026</sub></td>
+    <td width="33%" valign="top"><img src="assets/photos/jozijug-1-wide.jpg" alt="Nevin presenting One Prompt. Many Workers. at Jozi-JUG"><br><sub>One Prompt. Many Workers., Jozi-JUG, August 2026</sub></td>
     <td width="33%" valign="top"><img src="assets/photos/stokvel-1.jpg" alt="Nevin running the live stokvel on stage at the Investec Q4 meetup"><br><sub>The Treasurer Is a Smart Contract, Investec, December 2026</sub></td>
   </tr>
 </table>
