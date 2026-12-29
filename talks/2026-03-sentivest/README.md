@@ -8,13 +8,17 @@
   <img src="https://raw.githubusercontent.com/Nevvyboi/SentiVest/main/docs/screenshots/02-knowledge-graph.png" alt="The SentiVest knowledge graph and life simulator" width="100%">
 </p>
 
-| | |
-|---|---|
 | **Event** | Investec Developer Community meetup |
-| **When** | March 2026 |
+|---|---|
+| **When** | 19 March 2026 |
 | **Format** | About 17 minutes, slides plus a live demo |
 | **Code** | [github.com/Nevvyboi/SentiVest](https://github.com/Nevvyboi/SentiVest) |
+| **Event page** | [Investec Developer Meetup on Luma](https://luma.com/vszmuaec) |
 | **LinkedIn post** | [The write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7440645944376930305/) |
+
+### On the night
+
+<p align="center"><img src="../../assets/photos/sentivest-1.jpg" alt="Nevin explaining why SentiVest uses a knowledge graph" width="85%"><br><sub>Explaining why a knowledge graph beats a flat table</sub></p>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-async-009688?style=flat-square&logo=fastapi&logoColor=white)

@@ -8,14 +8,23 @@
   <img src="https://raw.githubusercontent.com/Nevvyboi/OnePromptManyWorkers/main/assets/live-stage.png" alt="The Live Build stage: a crew of agents building a landing page" width="100%">
 </p>
 
-| | |
-|---|---|
 | **Event** | Jozi-JUG |
-| **When** | 13 August 2026 |
+|---|---|
+| **When** | Wednesday 12 August 2026 |
 | **Where** | Nedbank, Sandton, Johannesburg |
 | **Format** | About 30 minutes, with a live build driven by the audience |
 | **Code** | [github.com/Nevvyboi/OnePromptManyWorkers](https://github.com/Nevvyboi/OnePromptManyWorkers) |
+| **Event page** | [Jozi-JUG Monthly Java/JVM Meetup](https://www.meetup.com/jozi-jug/events/315967362/) |
 | **LinkedIn post** | [The write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7494664353493979136/) |
+
+### On the night
+
+<table>
+  <tr>
+    <td width="40%" valign="top"><img src="../../assets/photos/jozijug-1.jpg" alt="Nevin presenting at Jozi-JUG"></td>
+    <td width="60%" valign="top"><img src="../../assets/photos/jozijug-2.jpg" alt="The Jozi-JUG audience at Nedbank Sandton"><br><sub>The room at Nedbank Sandton</sub></td>
+  </tr>
+</table>
 
 ![Java](https://img.shields.io/badge/Java-17-b07219?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white)

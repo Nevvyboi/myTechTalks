@@ -8,13 +8,18 @@
   <img src="https://raw.githubusercontent.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/main/assets/hero.png" alt="The Treasurer Is a Smart Contract" width="100%">
 </p>
 
-| | |
-|---|---|
 | **Event** | Investec developer community, final event of Q4 2026 |
-| **When** | Q4 2026 |
+|---|---|
+| **When** | 8 December 2026 |
 | **Format** | 25 minutes plus 5 minutes of questions, eight live demos |
 | **Code** | [github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity) |
 | **Slides** | [PDF, dark edition](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract.pdf) |
+| **LinkedIn post** | [The write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7536173678355537921/) |
+
+### On the night
+
+<p align="center"><img src="../../assets/photos/stokvel-1.jpg" alt="Nevin running the live stokvel on stage" width="85%"><br><sub>Round three of the live stokvel: R20,000 in the pot, the bank on the right, the chain on the left</sub></p>
+
 
 ![Solidity](https://img.shields.io/badge/Solidity-0.8.24-363636?style=flat-square&logo=solidity&logoColor=white)
 ![Foundry](https://img.shields.io/badge/Foundry-forge%20%2B%20anvil-f5a524?style=flat-square)

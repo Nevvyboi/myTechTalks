@@ -30,18 +30,28 @@ My talks are built around a live demo, and every one of them comes with a public
     </td>
     <td width="33%" valign="top">
       <a href="talks/2026-q4-the-treasurer-is-a-smart-contract/"><img src="https://raw.githubusercontent.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/main/assets/slides/dark/01.png" alt="The Treasurer Is a Smart Contract title slide"></a>
-      <br><sub>Q4 2026</sub><br>
+      <br><sub>DECEMBER 2026</sub><br>
       <b><a href="talks/2026-q4-the-treasurer-is-a-smart-contract/">The Treasurer Is a Smart Contract</a></b><br>
       A stokvel rebuilt with Solidity and Investec Programmable Banking, then attacked on stage.
     </td>
   </tr>
 </table>
 
+## On stage
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="assets/photos/sentivest-1.jpg" alt="Nevin presenting SentiVest at the Investec developer meetup"><br><sub>SentiVest, Investec, March 2026</sub></td>
+    <td width="33%" valign="top"><img src="assets/photos/jozijug-1.jpg" alt="Nevin presenting One Prompt. Many Workers. at Jozi-JUG"><br><sub>One Prompt. Many Workers., Jozi-JUG, August 2026</sub></td>
+    <td width="33%" valign="top"><img src="assets/photos/stokvel-1.jpg" alt="Nevin running the live stokvel on stage at the Investec Q4 meetup"><br><sub>The Treasurer Is a Smart Contract, Investec, December 2026</sub></td>
+  </tr>
+</table>
+
 | # | Talk | Event | When | Links |
 |:-:|---|---|---|---|
-| 1 | [SentiVest](#1-sentivest) | Investec Developer Community meetup | March 2026 | [Notes](talks/2026-03-sentivest/) · [Code](https://github.com/Nevvyboi/SentiVest) · [Post](https://www.linkedin.com/feed/update/urn:li:activity:7440645944376930305/) |
-| 2 | [One Prompt. Many Workers.](#2-one-prompt-many-workers) | Jozi-JUG, Nedbank, Sandton | 13 August 2026 | [Notes](talks/2026-08-one-prompt-many-workers/) · [Code](https://github.com/Nevvyboi/OnePromptManyWorkers) · [Post](https://www.linkedin.com/feed/update/urn:li:activity:7494664353493979136/) |
-| 3 | [The Treasurer Is a Smart Contract](#3-the-treasurer-is-a-smart-contract) | Investec developer community | Q4 2026 | [Notes](talks/2026-q4-the-treasurer-is-a-smart-contract/) · [Code](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity) · [Slides (PDF)](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract.pdf) |
+| 1 | [SentiVest](#1-sentivest) | Investec Developer Community meetup | 19 March 2026 | [Notes](talks/2026-03-sentivest/) · [Code](https://github.com/Nevvyboi/SentiVest) · [Post](https://www.linkedin.com/feed/update/urn:li:activity:7440645944376930305/) |
+| 2 | [One Prompt. Many Workers.](#2-one-prompt-many-workers) | Jozi-JUG, Nedbank, Sandton | 12 August 2026 | [Notes](talks/2026-08-one-prompt-many-workers/) · [Code](https://github.com/Nevvyboi/OnePromptManyWorkers) · [Post](https://www.linkedin.com/feed/update/urn:li:activity:7494664353493979136/) |
+| 3 | [The Treasurer Is a Smart Contract](#3-the-treasurer-is-a-smart-contract) | Investec developer community | 8 December 2026 | [Notes](talks/2026-q4-the-treasurer-is-a-smart-contract/) · [Code](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity) · [Slides (PDF)](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract.pdf) · [Post](https://www.linkedin.com/feed/update/urn:li:activity:7536173678355537921/) |
 
 ---
 
@@ -57,10 +67,9 @@ My talks are built around a live demo, and every one of them comes with a public
 ![WebSocket](https://img.shields.io/badge/WebSocket-real%20time-555555?style=flat-square)
 ![Investec Open API](https://img.shields.io/badge/Investec-Open%20API-1f2937?style=flat-square)
 
-| | |
-|---|---|
 | **Event** | Investec Developer Community meetup |
-| **When** | March 2026 |
+|---|---|
+| **When** | 19 March 2026 |
 | **Format** | About 17 minutes, slides plus a live demo |
 
 Banking apps show you a balance and a list of transactions, and that is where they stop. SentiVest is what I built to see how far an agent could go instead: it watches every transaction, scores it for fraud, keeps a knowledge graph of your accounts, merchants, budgets, loans and goals, and warns you before a problem lands. You can talk to it by voice. The model is a small Qwen 2.5 running locally through Ollama, so no financial data leaves the laptop, and if the model is not running the app falls back to rules and keeps working.
@@ -70,6 +79,7 @@ Banking apps show you a balance and a list of transactions, and that is where th
 - Code: [Nevvyboi/SentiVest](https://github.com/Nevvyboi/SentiVest)
 - Slides: [`presentation.html`](https://github.com/Nevvyboi/SentiVest/blob/main/presentation.html) (download and open in a browser)
 - Speaker script: [`SPEECH.md`](https://github.com/Nevvyboi/SentiVest/blob/main/SPEECH.md)
+- Event page: [Investec Developer Meetup, 19 March 2026](https://luma.com/vszmuaec)
 - LinkedIn post: [the write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7440645944376930305/)
 - Talk notes: [talks/2026-03-sentivest](talks/2026-03-sentivest/)
 
@@ -86,10 +96,9 @@ Banking apps show you a balance and a list of transactions, and that is where th
 ![Server-Sent Events](https://img.shields.io/badge/SSE-live%20to%20the%20projector-555555?style=flat-square)
 ![Local](https://img.shields.io/badge/runs-100%25%20local-F5A524?style=flat-square)
 
-| | |
-|---|---|
 | **Event** | Jozi-JUG |
-| **When** | 13 August 2026 |
+|---|---|
+| **When** | Wednesday 12 August 2026 |
 | **Where** | Nedbank, Sandton, Johannesburg |
 | **Format** | About 30 minutes, with a live build driven by the audience |
 
@@ -102,6 +111,7 @@ The talk climbs from a single prompt, to an agent (a model, tools and a loop), t
 - Slides (HTML): [`deck/index.html`](https://github.com/Nevvyboi/OnePromptManyWorkers/blob/main/deck/index.html) (download and open in a browser)
 - Live demo app: [`live-build/`](https://github.com/Nevvyboi/OnePromptManyWorkers/tree/main/live-build) · Minimal CLI demo: [`demo-cli/`](https://github.com/Nevvyboi/OnePromptManyWorkers/tree/main/demo-cli)
 - Speaker script: [`talk/SPEECH.md`](https://github.com/Nevvyboi/OnePromptManyWorkers/blob/main/talk/SPEECH.md)
+- Event page: [Jozi-JUG Monthly Java/JVM Meetup on Meetup](https://www.meetup.com/jozi-jug/events/315967362/)
 - LinkedIn post: [the write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7494664353493979136/)
 - Talk notes: [talks/2026-08-one-prompt-many-workers](talks/2026-08-one-prompt-many-workers/)
 
@@ -119,10 +129,9 @@ The talk climbs from a single prompt, to an agent (a model, tools and a loop), t
 ![Base Sepolia](https://img.shields.io/badge/chain-Base%20Sepolia-0052ff?style=flat-square)
 ![Investec sandbox](https://img.shields.io/badge/Investec-sandbox%20only-2ec4b6?style=flat-square)
 
-| | |
-|---|---|
 | **Event** | Investec developer community, final event of Q4 2026 |
-| **When** | Q4 2026 |
+|---|---|
+| **When** | 8 December 2026 |
 | **Format** | 25 minutes plus 5 minutes of questions, eight live demos |
 
 More than 11 million South Africans save through stokvels, and every one of those clubs depends on one person: the treasurer. In this talk six volunteers form a stokvel on stage with printed member cards. Sandbox money moves through Investec's API, and a Solidity contract holds the rules. Then we try to steal from it, count a payment twice and hijack a vote, and watch the contract refuse each time. The design in one line: Investec holds the rand, the blockchain holds the rulebook, and the relayer between them only carries messages.
@@ -145,7 +154,7 @@ Everything runs on the Investec sandbox and on test networks. There is no real m
 ```
 myTechTalks/
 ├── README.md                  this page
-├── assets/                    the banner
+├── assets/                    the banner and photos from the talks
 └── talks/
     ├── 2026-03-sentivest/
     ├── 2026-08-one-prompt-many-workers/
