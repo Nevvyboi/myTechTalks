@@ -1,4 +1,4 @@
-# SentiVest
+<h1 align="center"><img src="../../assets/tickets/sentivest.svg" alt="Talk 01: SentiVest, 19 March 2026, Investec Developer Community meetup" width="100%"></h1>
 
 **An AI private banking agent with a personal financial knowledge graph**
 
@@ -16,18 +16,13 @@
 | **Event page** | [Investec Developer Meetup on Luma](https://luma.com/vszmuaec) |
 | **LinkedIn post** | [The write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7440645944376930305/) |
 
-### On the night
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/on-the-night-dark.svg"><img src="../../assets/headers/sentivest/on-the-night-light.svg" alt="On the night" width="100%"></picture></h2>
 
 <p align="center"><img src="../../assets/photos/sentivest-1.jpg" alt="Nevin explaining why SentiVest uses a knowledge graph" width="85%"><br><sub>Explaining why a knowledge graph beats a flat table</sub></p>
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-async-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-Qwen%202.5-000000?style=flat-square)
-![D3.js](https://img.shields.io/badge/D3.js-graph%20view-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-real%20time-555555?style=flat-square)
-![Investec Open API](https://img.shields.io/badge/Investec-Open%20API-1f2937?style=flat-square)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/sentivest-dark.svg"><img src="../../assets/stacks/sentivest-light.svg" alt="Tech stack: Python, FastAPI, Ollama, D3.js, WebSocket, Investec Open API" width="100%"></picture></p>
 
-## Abstract
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/abstract-dark.svg"><img src="../../assets/headers/sentivest/abstract-light.svg" alt="Abstract" width="100%"></picture></h2>
 
 I bank with Investec, and like most people I open the app, check my balance, scroll a few transactions and close it. I do not learn anything from it. The talk starts from that itch: what would a banking app look like if it understood you?
 
@@ -37,7 +32,7 @@ The thing that makes this possible is a personal financial knowledge graph. Acco
 
 The demo covered the voice interface, the command center with its financial health score and loan eligibility check, and a life simulator that squeezes months of salary, debit orders, fraud attempts and life events into seconds so the room can watch the graph react.
 
-## Key takeaways
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/takeaways-dark.svg"><img src="../../assets/headers/sentivest/takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
 
 1. **The graph is the brain.** A database tells you what happened. A knowledge graph can tell you why it matters and what to do about it, because the connections are already there to follow.
 2. **Small and local is enough for this job.** The model is Qwen 2.5 (3 billion parameters) running through Ollama on a laptop. Financial data never leaves the device, there are no API costs, and there are no rate limits.
@@ -45,7 +40,7 @@ The demo covered the voice interface, the command center with its financial heal
 4. **Not everything needs a model.** Fraud scoring is six weighted indicators (unknown merchant, late night, high value, foreign origin, rapid succession, round amounts). The multi-turn "Pay Mom R500" voice flow is regular expressions and a state machine.
 5. **A wishlist for the Investec API team, who were in the room.** Push events for transactions, a transfer and payment endpoint in the sandbox, a beneficiary API, and richer sandbox data. The sandbox being pull-only is the reason the life simulator exists.
 
-## Tech stack
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/tech-stack-dark.svg"><img src="../../assets/headers/sentivest/tech-stack-light.svg" alt="Tech stack" width="100%"></picture></h2>
 
 | Layer | Technology |
 |---|---|
@@ -58,7 +53,7 @@ The demo covered the voice interface, the command center with its financial heal
 | Visualisation | D3.js |
 | Frontend | One HTML file, plain JavaScript and CSS |
 
-## Materials
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/materials-dark.svg"><img src="../../assets/headers/sentivest/materials-light.svg" alt="Materials" width="100%"></picture></h2>
 
 - Slides: [`presentation.html`](https://github.com/Nevvyboi/SentiVest/blob/main/presentation.html). Download it and open it in a browser. Space or the arrow keys move between slides, `F` goes fullscreen, `N` shows the speaker notes.
 - Speaker script: [`SPEECH.md`](https://github.com/Nevvyboi/SentiVest/blob/main/SPEECH.md)

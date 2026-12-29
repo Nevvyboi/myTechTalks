@@ -1,4 +1,4 @@
-# One Prompt. Many Workers.
+<h1 align="center"><img src="../../assets/tickets/java.svg" alt="Talk 02: One Prompt. Many Workers., Wednesday 12 August 2026, Jozi-JUG, Nedbank, Sandton" width="100%"></h1>
 
 **Building multi-agent AI systems in Java, where a single sentence commands a whole crew**
 
@@ -17,7 +17,7 @@
 | **Event page** | [Jozi-JUG Monthly Java/JVM Meetup](https://www.meetup.com/jozi-jug/events/315967362/) |
 | **LinkedIn post** | [The write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7494664353493979136/) |
 
-### On the night
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/on-the-night-dark.svg"><img src="../../assets/headers/java/on-the-night-light.svg" alt="On the night" width="100%"></picture></h2>
 
 <table>
   <tr>
@@ -26,13 +26,9 @@
   </tr>
 </table>
 
-![Java](https://img.shields.io/badge/Java-17-b07219?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![LangChain4j](https://img.shields.io/badge/LangChain4j-1.x-1C3C3C?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-Qwen%202.5-000000?style=flat-square)
-![Local](https://img.shields.io/badge/runs-100%25%20local-F5A524?style=flat-square)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/java-dark.svg"><img src="../../assets/stacks/java-light.svg" alt="Tech stack: Java, Spring Boot, LangChain4j, Ollama, Local" width="100%"></picture></p>
 
-## Abstract
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/abstract-dark.svg"><img src="../../assets/headers/java/abstract-light.svg" alt="Abstract" width="100%"></picture></h2>
 
 The talk is built in five acts, and each one adds a layer.
 
@@ -42,7 +38,7 @@ Then the room takes over. People scan a QR code and send one line from their pho
 
 Every token runs on one laptop. Nothing leaves the room.
 
-## Key takeaways
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/takeaways-dark.svg"><img src="../../assets/headers/java/takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
 
 1. **You do not program an agent, you constrain it.** The prompt says what, the tools say how far, the schema says what shape, and the orchestration says who. Good agent design is good constraint design.
 2. **An agent is a model, tools and a loop.** Once you see it that way it stops being mysterious, and it becomes ordinary engineering.
@@ -51,7 +47,7 @@ Every token runs on one laptop. Nothing leaves the room.
 5. **The model was the easy part, the harness is the work.** Calling the model is a few lines. What makes it safe to run in front of a room is everything around it: timing every agent, checking output mechanically before it reaches the screen, and a mock mode as the safety net on stage.
 6. **Local is fast enough to do live.** Measured on an M-series Mac with 32GB, a full build on `qwen2.5:7b` takes 11.6 to 14 seconds, and a background build on `qwen2.5:3b` takes about 5 seconds.
 
-## Tech stack
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/tech-stack-dark.svg"><img src="../../assets/headers/java/tech-stack-light.svg" alt="Tech stack" width="100%"></picture></h2>
 
 | Layer | Technology |
 |---|---|
@@ -62,7 +58,7 @@ Every token runs on one laptop. Nothing leaves the room.
 | Front ends | Plain HTML, CSS and JavaScript, no build step |
 | Decks | A single-file HTML deck, and PowerPoint generated with pptxgenjs |
 
-## Materials
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/materials-dark.svg"><img src="../../assets/headers/java/materials-light.svg" alt="Materials" width="100%"></picture></h2>
 
 - Slides (PowerPoint): [light edition](https://github.com/Nevvyboi/OnePromptManyWorkers/blob/main/slides/One-Prompt-Many-Workers-Light.pptx) and [dark edition](https://github.com/Nevvyboi/OnePromptManyWorkers/blob/main/slides/One-Prompt-Many-Workers.pptx)
 - Slides (HTML): [`deck/index.html`](https://github.com/Nevvyboi/OnePromptManyWorkers/blob/main/deck/index.html). Download it and open it in a browser. `F` goes fullscreen, `N` shows the presenter notes.
@@ -71,7 +67,7 @@ Every token runs on one laptop. Nothing leaves the room.
 - Speaker script: [`talk/SPEECH.md`](https://github.com/Nevvyboi/OnePromptManyWorkers/blob/main/talk/SPEECH.md)
 - Rehearsal guide: [`REHEARSAL.md`](https://github.com/Nevvyboi/OnePromptManyWorkers/blob/main/REHEARSAL.md)
 
-## Try it
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/try-it-dark.svg"><img src="../../assets/headers/java/try-it-light.svg" alt="Try it" width="100%"></picture></h2>
 
 The repo has a mock mode that needs no model, so you can see the whole experience in a minute:
 

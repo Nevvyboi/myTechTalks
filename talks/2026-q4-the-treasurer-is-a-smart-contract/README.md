@@ -1,4 +1,4 @@
-# The Treasurer Is a Smart Contract
+<h1 align="center"><img src="../../assets/tickets/stokvel.svg" alt="Talk 03: The Treasurer Is a Smart Contract, 8 December 2026, Investec Developer Community Q4 meetup" width="100%"></h1>
 
 **Rebuilding the stokvel with Solidity and Investec Programmable Banking**
 
@@ -16,22 +16,15 @@
 | **Slides** | [PDF, dark edition](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract.pdf) |
 | **LinkedIn post** | [The write-up from the night](https://www.linkedin.com/feed/update/urn:li:activity:7536173678355537921/) |
 
-### On the night
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/on-the-night-dark.svg"><img src="../../assets/headers/stokvel/on-the-night-light.svg" alt="On the night" width="100%"></picture></h2>
 
 <p align="center"><img src="../../assets/photos/stokvel-1.jpg" alt="Nevin running the live stokvel on stage" width="85%"><br><sub>Round three of the live stokvel: R20,000 in the pot, the bank on the right, the chain on the left</sub></p>
 
-
-![Solidity](https://img.shields.io/badge/Solidity-0.8.24-363636?style=flat-square&logo=solidity&logoColor=white)
-![Foundry](https://img.shields.io/badge/Foundry-forge%20%2B%20anvil-f5a524?style=flat-square)
-![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-5.7-4e5ee4?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-viem-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Base Sepolia](https://img.shields.io/badge/chain-Base%20Sepolia-0052ff?style=flat-square)
-![Investec sandbox](https://img.shields.io/badge/Investec-sandbox%20only-2ec4b6?style=flat-square)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/stokvel-dark.svg"><img src="../../assets/stacks/stokvel-light.svg" alt="Tech stack: Solidity, Foundry, OpenZeppelin, TypeScript, Next.js, Base Sepolia, Investec sandbox" width="100%"></picture></p>
 
 > Everything in this talk runs on the Investec sandbox and on test networks (local Anvil, Base Sepolia). No production API, no mainnet, no real money. The six members are fictional and the keys on the member cards are throwaway testnet keys.
 
-## Abstract
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/abstract-dark.svg"><img src="../../assets/headers/stokvel/abstract-light.svg" alt="Abstract" width="100%"></picture></h2>
 
 A stokvel runs on trust: who paid, whose turn it is, and whether the money is still there. Today that trust lives in WhatsApp groups and one person's banking app. More than 11 million South Africans save this way, across about 810,000 stokvels and roughly R50bn a year (NASASA via [EWN, 14 August 2025](https://www.ewn.co.za/2025/08/14/more-than-11-million-south-africans-are-members-of-stokvels-nasasa)).
 
@@ -39,7 +32,7 @@ This talk combines Investec Programmable Banking with a Solidity contract so the
 
 On stage, six volunteers form a stokvel committee with printed member cards. Card round-ups flow on chain, the month-end payout goes out through the Investec transfers API, a proof-of-reserves check catches a dishonest treasurer, a fuzzer finds a real bug in seconds, and a "stolen" card is recovered by a members' vote. There are no wallets and no crypto to buy, and the audience can follow every step on their own phones.
 
-## The eight demos
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/demos-dark.svg"><img src="../../assets/headers/stokvel/demos-light.svg" alt="The eight demos" width="100%"></picture></h2>
 
 | # | Demo | What the room sees |
 |:-:|---|---|
@@ -52,14 +45,14 @@ On stage, six volunteers form a stokvel committee with printed member cards. Car
 | 7 | Vote | Members sign a gasless vote with their cards, and a timelock holds the result |
 | 8 | Stolen card | Social recovery moves a membership to a spare card |
 
-## Key takeaways
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/takeaways-dark.svg"><img src="../../assets/headers/stokvel/takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
 
 1. **The hybrid pattern.** Money stays in the bank, rules live on chain, and the relayer is a messenger only. The design is about what each part cannot do: the bank cannot know the rules, the contract cannot hold money or see the bank, and the relayer cannot pick a recipient, invent a balance or repeat a payment.
 2. **Security as code.** Idempotency, proof of reserves, invariants and timelocks, each one shown breaking and then holding. The contract has 76 tests, and four invariants hold through 10,000 random months on V2 while V1 breaks with a two-call reproduction.
 3. **Better UX than "lose your key, lose everything".** Gasless signatures, approvals written as one English sentence, and social recovery when a card goes missing.
 4. **Say the limits out loud.** The relayer is trusted to report what the bank did, and the attestor is trusted to sign the real balance. The code cannot enforce either, so the talk has an "honest limits" slide and the repo writes it down in [`docs/SECURITY.md`](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/docs/SECURITY.md).
 
-## Tech stack
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/tech-stack-dark.svg"><img src="../../assets/headers/stokvel/tech-stack-light.svg" alt="Tech stack" width="100%"></picture></h2>
 
 | Part | Technology |
 |---|---|
@@ -70,7 +63,7 @@ On stage, six volunteers form a stokvel committee with printed member cards. Car
 | Chain | Local Anvil for the offline demo, Base Sepolia for the public one |
 | Member cards | Python generator for printable cards with QR codes |
 
-## Materials
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/materials-dark.svg"><img src="../../assets/headers/stokvel/materials-light.svg" alt="Materials" width="100%"></picture></h2>
 
 - Slides (PDF): [dark edition](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract.pdf) and [light edition](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract-Light.pdf)
 - Slides (PowerPoint): [dark edition](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract.pptx) and [light edition](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract-Light.pptx)
@@ -81,7 +74,7 @@ On stage, six volunteers form a stokvel committee with printed member cards. Car
 - The contract: [`contracts/src/Stokvel.sol`](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/contracts/src/Stokvel.sol)
 - Final talk files: the [`archive/final-talk-files`](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/tree/archive/final-talk-files) branch has the last speech edits and the [web slides](https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/tree/archive/final-talk-files/slides/web)
 
-## Try it
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/try-it-dark.svg"><img src="../../assets/headers/stokvel/try-it-light.svg" alt="Try it" width="100%"></picture></h2>
 
 The whole demo runs offline with one command. You need [Foundry](https://getfoundry.sh) and Node 20 or newer.
 
@@ -91,6 +84,6 @@ cd StokvelProgrammableBankingWithSolidity
 ./scripts/demo.sh --mock
 ```
 
-## Credits
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/credits-dark.svg"><img src="../../assets/headers/stokvel/credits-light.svg" alt="Credits" width="100%"></picture></h2>
 
 The card code builds on two Investec community tutorials by Peter Smythe: [invapi-dual-auth](https://github.com/petersmythe/invapi-dual-auth) and [investec-swipe-n-save](https://github.com/petersmythe/investec-swipe-n-save).

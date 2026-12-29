@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 100" width="1280" height="100" role="img" aria-label="Python 3.10+, FastAPI async, Ollama Qwen 2.5, knowledge graph custom, in memory, D3.js graph view, WebSocket real time, Investec Open API" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<rect x="2.0" y="2" width="164.2" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M8.0 2H89.2V44H8.0A6 6 0 0 1 2.0 38V8A6 6 0 0 1 8.0 2Z" fill="#12a594"/>
+<text x="15" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="61.2" lengthAdjust="spacing">PYTHON</text>
+<text x="102.2" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="51.0" lengthAdjust="spacing">3.10+</text>
+<rect x="178.2" y="2" width="174.4" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M184.2 2H275.6V44H184.2A6 6 0 0 1 178.2 38V8A6 6 0 0 1 184.2 2Z" fill="#12a594"/>
+<text x="191.2" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="71.4" lengthAdjust="spacing">FASTAPI</text>
+<text x="288.6" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="51.0" lengthAdjust="spacing">async</text>
+<rect x="364.6" y="2" width="194.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M370.6 2H451.8V44H370.6A6 6 0 0 1 364.6 38V8A6 6 0 0 1 370.6 2Z" fill="#12a594"/>
+<text x="377.6" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="61.2" lengthAdjust="spacing">OLLAMA</text>
+<text x="464.8" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="81.6" lengthAdjust="spacing">Qwen 2.5</text>
+<rect x="571.4" y="2" width="378.4" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M577.4 2H750.4V44H577.4A6 6 0 0 1 571.4 38V8A6 6 0 0 1 577.4 2Z" fill="#12a594"/>
+<text x="584.4" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="153.0" lengthAdjust="spacing">KNOWLEDGE GRAPH</text>
+<text x="763.4" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="173.4" lengthAdjust="spacing">custom, in memory</text>
+<rect x="961.8" y="2" width="205.0" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M967.8 2H1038.8V44H967.8A6 6 0 0 1 961.8 38V8A6 6 0 0 1 967.8 2Z" fill="#12a594"/>
+<text x="974.8" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="51.0" lengthAdjust="spacing">D3.JS</text>
+<text x="1051.8" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="102.0" lengthAdjust="spacing">graph view</text>
+<rect x="2.0" y="56" width="235.6" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M8.0 56H119.8V98H8.0A6 6 0 0 1 2.0 92V62A6 6 0 0 1 8.0 56Z" fill="#12a594"/>
+<text x="15" y="83" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="91.8" lengthAdjust="spacing">WEBSOCKET</text>
+<text x="132.8" y="83" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="91.8" lengthAdjust="spacing">real time</text>
+<rect x="249.6" y="56" width="215.2" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M255.6 56H357.2V98H255.6A6 6 0 0 1 249.6 92V62A6 6 0 0 1 255.6 56Z" fill="#12a594"/>
+<text x="262.6" y="83" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="81.6" lengthAdjust="spacing">INVESTEC</text>
+<text x="370.2" y="83" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="81.6" lengthAdjust="spacing">Open API</text>
+</svg>

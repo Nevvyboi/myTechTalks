@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 46" width="1280" height="46" role="img" aria-label="Java 17, Spring Boot 3.3, LangChain4j 1.x, Ollama Qwen 2.5, SSE live to the projector, runs 100% local" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<rect x="2.0" y="2" width="113.2" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M8.0 2H68.8V44H8.0A6 6 0 0 1 2.0 38V8A6 6 0 0 1 8.0 2Z" fill="#f5a524"/>
+<text x="15" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="40.8" lengthAdjust="spacing">JAVA</text>
+<text x="81.8" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="20.4" lengthAdjust="spacing">17</text>
+<rect x="127.2" y="2" width="194.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M133.2 2H265.4V44H133.2A6 6 0 0 1 127.2 38V8A6 6 0 0 1 133.2 2Z" fill="#f5a524"/>
+<text x="140.2" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="112.2" lengthAdjust="spacing">SPRING BOOT</text>
+<text x="278.4" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="30.6" lengthAdjust="spacing">3.3</text>
+<rect x="334.0" y="2" width="194.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M340.0 2H472.2V44H340.0A6 6 0 0 1 334.0 38V8A6 6 0 0 1 340.0 2Z" fill="#f5a524"/>
+<text x="347.0" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="112.2" lengthAdjust="spacing">LANGCHAIN4J</text>
+<text x="485.2" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="30.6" lengthAdjust="spacing">1.x</text>
+<rect x="540.8" y="2" width="194.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M546.8 2H628.0V44H546.8A6 6 0 0 1 540.8 38V8A6 6 0 0 1 546.8 2Z" fill="#f5a524"/>
+<text x="553.8" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="61.2" lengthAdjust="spacing">OLLAMA</text>
+<text x="641.0" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="81.6" lengthAdjust="spacing">Qwen 2.5</text>
+<rect x="747.6" y="2" width="296.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M753.6 2H804.2V44H753.6A6 6 0 0 1 747.6 38V8A6 6 0 0 1 753.6 2Z" fill="#f5a524"/>
+<text x="760.6" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="30.6" lengthAdjust="spacing">SSE</text>
+<text x="817.2" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="214.2" lengthAdjust="spacing">live to the projector</text>
+<rect x="1056.4" y="2" width="194.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M1062.4 2H1123.2V44H1062.4A6 6 0 0 1 1056.4 38V8A6 6 0 0 1 1062.4 2Z" fill="#f5a524"/>
+<text x="1069.4" y="29" font-size="17" font-weight="700" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="40.8" lengthAdjust="spacing">RUNS</text>
+<text x="1136.2" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="102.0" lengthAdjust="spacing">100% local</text>
+</svg>

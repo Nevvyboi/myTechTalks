@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 100" width="1280" height="100" role="img" aria-label="Solidity 0.8.24, Foundry forge + anvil, OpenZeppelin 5.7, TypeScript viem, Next.js 16, chain Base Sepolia, Investec sandbox only" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<rect x="2.0" y="2" width="194.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M8.0 2H109.6V44H8.0A6 6 0 0 1 2.0 38V8A6 6 0 0 1 8.0 2Z" fill="#7257ea"/>
+<text x="15" y="29" font-size="17" font-weight="700" fill="#f2e9d8" text-anchor="start" letter-spacing="0" textLength="81.6" lengthAdjust="spacing">SOLIDITY</text>
+<text x="122.6" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="61.2" lengthAdjust="spacing">0.8.24</text>
+<rect x="208.8" y="2" width="256.0" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M214.8 2H306.2V44H214.8A6 6 0 0 1 208.8 38V8A6 6 0 0 1 214.8 2Z" fill="#7257ea"/>
+<text x="221.8" y="29" font-size="17" font-weight="700" fill="#f2e9d8" text-anchor="start" letter-spacing="0" textLength="71.4" lengthAdjust="spacing">FOUNDRY</text>
+<text x="319.2" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="132.6" lengthAdjust="spacing">forge + anvil</text>
+<rect x="476.8" y="2" width="205.0" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M482.8 2H625.2V44H482.8A6 6 0 0 1 476.8 38V8A6 6 0 0 1 482.8 2Z" fill="#7257ea"/>
+<text x="489.8" y="29" font-size="17" font-weight="700" fill="#f2e9d8" text-anchor="start" letter-spacing="0" textLength="122.4" lengthAdjust="spacing">OPENZEPPELIN</text>
+<text x="638.2" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="30.6" lengthAdjust="spacing">5.7</text>
+<rect x="693.8" y="2" width="194.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M699.8 2H821.8V44H699.8A6 6 0 0 1 693.8 38V8A6 6 0 0 1 699.8 2Z" fill="#7257ea"/>
+<text x="706.8" y="29" font-size="17" font-weight="700" fill="#f2e9d8" text-anchor="start" letter-spacing="0" textLength="102.0" lengthAdjust="spacing">TYPESCRIPT</text>
+<text x="834.8" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="40.8" lengthAdjust="spacing">viem</text>
+<rect x="900.6" y="2" width="143.8" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M906.6 2H998.0V44H906.6A6 6 0 0 1 900.6 38V8A6 6 0 0 1 906.6 2Z" fill="#7257ea"/>
+<text x="913.6" y="29" font-size="17" font-weight="700" fill="#f2e9d8" text-anchor="start" letter-spacing="0" textLength="71.4" lengthAdjust="spacing">NEXT.JS</text>
+<text x="1011.0" y="29" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="20.4" lengthAdjust="spacing">16</text>
+<rect x="2.0" y="56" width="225.4" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M8.0 56H79.0V98H8.0A6 6 0 0 1 2.0 92V62A6 6 0 0 1 8.0 56Z" fill="#7257ea"/>
+<text x="15" y="83" font-size="17" font-weight="700" fill="#f2e9d8" text-anchor="start" letter-spacing="0" textLength="51.0" lengthAdjust="spacing">CHAIN</text>
+<text x="92.0" y="83" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="122.4" lengthAdjust="spacing">Base Sepolia</text>
+<rect x="239.4" y="56" width="256.0" height="42" rx="6" fill="none" stroke="#1c1815" stroke-width="2"/>
+<path d="M245.4 56H347.0V98H245.4A6 6 0 0 1 239.4 92V62A6 6 0 0 1 245.4 56Z" fill="#7257ea"/>
+<text x="252.4" y="83" font-size="17" font-weight="700" fill="#f2e9d8" text-anchor="start" letter-spacing="0" textLength="81.6" lengthAdjust="spacing">INVESTEC</text>
+<text x="360.0" y="83" font-size="17" font-weight="500" fill="#1c1815" text-anchor="start" letter-spacing="0" textLength="122.4" lengthAdjust="spacing">sandbox only</text>
+</svg>
