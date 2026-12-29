@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 634" width="1280" height="634" role="img" aria-labelledby="t d" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
 <title id="t">myTechTalks by Nevin Tom</title>
-<desc id="d">A line-up poster for the talks Nevin Tom gave at South African tech meetups in 2026: SentiVest on 19 March, One Prompt. Many Workers. on 12 August, and The Treasurer Is a Smart Contract on 8 December.</desc>
+<desc id="d">A line-up poster for the talks Nevin Tom has given. The line-up: SentiVest on 19 March 2026, One Prompt. Many Workers. on 12 August 2026, The Treasurer Is a Smart Contract on 8 December 2026.</desc>
 <style>.disc{mix-blend-mode:multiply;animation:dr 9s ease-in-out infinite alternate}.d2{animation-delay:-3s}.d3{animation-delay:-6s}@keyframes dr{from{transform:translate(-5px,3px)}to{transform:translate(5px,-4px)}}.ring{animation:sp 70s linear infinite;transform-origin:1092px 226px}@keyframes sp{to{transform:rotate(360deg)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <defs><pattern id="g" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#1c1815" opacity=".07"/></pattern><path id="rp" d="M1092 226m-51 0a51 51 0 1 1 102 0a51 51 0 1 1 -102 0"/></defs>
 <rect width="1280" height="634" rx="14" fill="#f2e9d8"/>

@@ -1,8 +1,12 @@
+<!-- gen:top:start -->
 <h1 align="center"><img src="../../assets/tickets/java.svg" alt="Talk 02: One Prompt. Many Workers., Wednesday 12 August 2026, Jozi-JUG, Nedbank, Sandton" width="100%"></h1>
 
 **Building multi-agent AI systems in Java, where a single sentence commands a whole crew**
 
 [Back to all talks](../../README.md)
+<!-- gen:top:end -->
+
+The talk climbs from a single prompt, to an agent (a model, tools and a loop), to a crew of agents that split one job between them. Then it does it for real: people in the room scan a QR code and send an idea from their phones, and a crew of local agents turns each idea into a landing page on the projector while everyone watches the handoffs happen. Everything runs on one laptop through Ollama, with Spring Boot and LangChain4j doing the orchestration. The line I wanted people to leave with: you do not program an agent, you constrain it.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nevvyboi/OnePromptManyWorkers/main/assets/live-stage.png" alt="The Live Build stage: a crew of agents building a landing page" width="100%">
@@ -26,7 +30,9 @@
   </tr>
 </table>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/java-dark.svg"><img src="../../assets/stacks/java-light.svg" alt="Tech stack: Java, Spring Boot, LangChain4j, Ollama, Local" width="100%"></picture></p>
+<!-- gen:stack:start -->
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/java-dark.svg"><img src="../../assets/stacks/java-light.svg" alt="Tech stack: Java 17, Spring Boot 3.3, LangChain4j 1.x, Ollama Qwen 2.5, SSE live to the projector, runs 100% local" width="100%"></picture></p>
+<!-- gen:stack:end -->
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/abstract-dark.svg"><img src="../../assets/headers/java/abstract-light.svg" alt="Abstract" width="100%"></picture></h2>
 
@@ -38,7 +44,7 @@ Then the room takes over. People scan a QR code and send one line from their pho
 
 Every token runs on one laptop. Nothing leaves the room.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/takeaways-dark.svg"><img src="../../assets/headers/java/takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/java/key-takeaways-dark.svg"><img src="../../assets/headers/java/key-takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
 
 1. **You do not program an agent, you constrain it.** The prompt says what, the tools say how far, the schema says what shape, and the orchestration says who. Good agent design is good constraint design.
 2. **An agent is a model, tools and a loop.** Once you see it that way it stops being mysterious, and it becomes ordinary engineering.

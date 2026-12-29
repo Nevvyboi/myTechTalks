@@ -1,0 +1,83 @@
+{
+  "site": {
+    "title": "myTechTalks",
+    "speaker": "Nevin Tom",
+    "place": "South Africa",
+    "github": "github.com/Nevvyboi",
+    "tagline": "Talks I have given, with the code, the slides and the write-ups.",
+    "seal": "EVERY TALK SHIPS WITH CODE + LIVE DEMO +"
+  },
+  "talks": [
+    {
+      "id": "sentivest",
+      "folder": "2026-03-sentivest",
+      "title": "SentiVest",
+      "subtitle": "An AI private banking agent with a personal financial knowledge graph",
+      "tagline": "An AI banking agent that runs on a laptop, built on a personal financial knowledge graph.",
+      "date": "2026-03-19",
+      "event": "Investec Developer Community meetup",
+      "host": "Investec",
+      "motif": "graph",
+      "photo": "assets/photos/sentivest-1.jpg",
+      "photo_alt": "Nevin presenting SentiVest at the Investec developer meetup",
+      "crop": [160, 140, 640, 576],
+      "links": [
+        ["Code", "https://github.com/Nevvyboi/SentiVest"],
+        ["Post", "https://www.linkedin.com/feed/update/urn:li:activity:7440645944376930305/"]
+      ],
+      "stack": [
+        ["Python", "3.10+"], ["FastAPI", "async"], ["Ollama", "Qwen 2.5"],
+        ["knowledge graph", "custom, in memory"], ["D3.js", "graph view"],
+        ["WebSocket", "real time"], ["Investec", "Open API"]
+      ]
+    },
+    {
+      "id": "java",
+      "folder": "2026-08-one-prompt-many-workers",
+      "title": "One Prompt. Many Workers.",
+      "subtitle": "Building multi-agent AI systems in Java, where a single sentence commands a whole crew",
+      "tagline": "Multi-agent AI in Java, fully local, with the audience sending the prompts.",
+      "date": "2026-08-12",
+      "weekday": true,
+      "event": "Jozi-JUG",
+      "venue": "Nedbank, Sandton",
+      "host": "Jozi-JUG",
+      "motif": "fan",
+      "photo": "assets/photos/jozijug-1-wide.jpg",
+      "photo_alt": "Nevin presenting One Prompt. Many Workers. at Jozi-JUG",
+      "crop": [90, 0, 746, 672],
+      "gamma": 1.35,
+      "links": [
+        ["Code", "https://github.com/Nevvyboi/OnePromptManyWorkers"],
+        ["Post", "https://www.linkedin.com/feed/update/urn:li:activity:7494664353493979136/"]
+      ],
+      "stack": [
+        ["Java", "17"], ["Spring Boot", "3.3"], ["LangChain4j", "1.x"], ["Ollama", "Qwen 2.5"],
+        ["SSE", "live to the projector"], ["runs", "100% local"]
+      ]
+    },
+    {
+      "id": "stokvel",
+      "folder": "2026-q4-the-treasurer-is-a-smart-contract",
+      "title": "The Treasurer Is a Smart Contract",
+      "subtitle": "Rebuilding the stokvel with Solidity and Investec Programmable Banking",
+      "tagline": "A stokvel rebuilt with Solidity and Investec Programmable Banking, then attacked on stage.",
+      "date": "2026-12-08",
+      "event": "Investec Developer Community Q4 meetup",
+      "host": "Investec",
+      "motif": "chain",
+      "photo": "assets/photos/stokvel-1.jpg",
+      "photo_alt": "Nevin running the live stokvel on stage at the Investec Q4 meetup",
+      "crop": [180, 200, 800, 720],
+      "links": [
+        ["Code", "https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity"],
+        ["Slides (PDF)", "https://github.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/blob/main/slides/The-Treasurer-Is-a-Smart-Contract.pdf"],
+        ["Post", "https://www.linkedin.com/feed/update/urn:li:activity:7536173678355537921/"]
+      ],
+      "stack": [
+        ["Solidity", "0.8.24"], ["Foundry", "forge + anvil"], ["OpenZeppelin", "5.7"], ["TypeScript", "viem"],
+        ["Next.js", "16"], ["chain", "Base Sepolia"], ["Investec", "sandbox only"]
+      ]
+    }
+  ]
+}

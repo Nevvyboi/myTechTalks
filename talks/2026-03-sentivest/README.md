@@ -1,8 +1,12 @@
+<!-- gen:top:start -->
 <h1 align="center"><img src="../../assets/tickets/sentivest.svg" alt="Talk 01: SentiVest, 19 March 2026, Investec Developer Community meetup" width="100%"></h1>
 
 **An AI private banking agent with a personal financial knowledge graph**
 
 [Back to all talks](../../README.md)
+<!-- gen:top:end -->
+
+Banking apps show you a balance and a list of transactions, and that is where they stop. SentiVest is what I built to see how far an agent could go instead: it watches every transaction, scores it for fraud, keeps a knowledge graph of your accounts, merchants, budgets, loans and goals, and warns you before a problem lands. You can talk to it by voice. The model is a small Qwen 2.5 running locally through Ollama, so no financial data leaves the laptop, and if the model is not running the app falls back to rules and keeps working.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nevvyboi/SentiVest/main/docs/screenshots/02-knowledge-graph.png" alt="The SentiVest knowledge graph and life simulator" width="100%">
@@ -20,7 +24,9 @@
 
 <p align="center"><img src="../../assets/photos/sentivest-1.jpg" alt="Nevin explaining why SentiVest uses a knowledge graph" width="85%"><br><sub>Explaining why a knowledge graph beats a flat table</sub></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/sentivest-dark.svg"><img src="../../assets/stacks/sentivest-light.svg" alt="Tech stack: Python, FastAPI, Ollama, D3.js, WebSocket, Investec Open API" width="100%"></picture></p>
+<!-- gen:stack:start -->
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/sentivest-dark.svg"><img src="../../assets/stacks/sentivest-light.svg" alt="Tech stack: Python 3.10+, FastAPI async, Ollama Qwen 2.5, knowledge graph custom, in memory, D3.js graph view, WebSocket real time, Investec Open API" width="100%"></picture></p>
+<!-- gen:stack:end -->
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/abstract-dark.svg"><img src="../../assets/headers/sentivest/abstract-light.svg" alt="Abstract" width="100%"></picture></h2>
 
@@ -32,7 +38,7 @@ The thing that makes this possible is a personal financial knowledge graph. Acco
 
 The demo covered the voice interface, the command center with its financial health score and loan eligibility check, and a life simulator that squeezes months of salary, debit orders, fraud attempts and life events into seconds so the room can watch the graph react.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/takeaways-dark.svg"><img src="../../assets/headers/sentivest/takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/sentivest/key-takeaways-dark.svg"><img src="../../assets/headers/sentivest/key-takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
 
 1. **The graph is the brain.** A database tells you what happened. A knowledge graph can tell you why it matters and what to do about it, because the connections are already there to follow.
 2. **Small and local is enough for this job.** The model is Qwen 2.5 (3 billion parameters) running through Ollama on a laptop. Financial data never leaves the device, there are no API costs, and there are no rate limits.

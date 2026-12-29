@@ -1,8 +1,12 @@
+<!-- gen:top:start -->
 <h1 align="center"><img src="../../assets/tickets/stokvel.svg" alt="Talk 03: The Treasurer Is a Smart Contract, 8 December 2026, Investec Developer Community Q4 meetup" width="100%"></h1>
 
 **Rebuilding the stokvel with Solidity and Investec Programmable Banking**
 
 [Back to all talks](../../README.md)
+<!-- gen:top:end -->
+
+More than 11 million South Africans save through stokvels, and every one of those clubs depends on one person: the treasurer. In this talk six volunteers form a stokvel on stage with printed member cards. Sandbox money moves through Investec's API, and a Solidity contract holds the rules. Then we try to steal from it, count a payment twice and hijack a vote, and watch the contract refuse each time. The design in one line: Investec holds the rand, the blockchain holds the rulebook, and the relayer between them only carries messages.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nevvyboi/StokvelProgrammableBankingWithSolidity/main/assets/hero.png" alt="The Treasurer Is a Smart Contract" width="100%">
@@ -20,7 +24,9 @@
 
 <p align="center"><img src="../../assets/photos/stokvel-1.jpg" alt="Nevin running the live stokvel on stage" width="85%"><br><sub>Round three of the live stokvel: R20,000 in the pot, the bank on the right, the chain on the left</sub></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/stokvel-dark.svg"><img src="../../assets/stacks/stokvel-light.svg" alt="Tech stack: Solidity, Foundry, OpenZeppelin, TypeScript, Next.js, Base Sepolia, Investec sandbox" width="100%"></picture></p>
+<!-- gen:stack:start -->
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/stacks/stokvel-dark.svg"><img src="../../assets/stacks/stokvel-light.svg" alt="Tech stack: Solidity 0.8.24, Foundry forge + anvil, OpenZeppelin 5.7, TypeScript viem, Next.js 16, chain Base Sepolia, Investec sandbox only" width="100%"></picture></p>
+<!-- gen:stack:end -->
 
 > Everything in this talk runs on the Investec sandbox and on test networks (local Anvil, Base Sepolia). No production API, no mainnet, no real money. The six members are fictional and the keys on the member cards are throwaway testnet keys.
 
@@ -32,7 +38,7 @@ This talk combines Investec Programmable Banking with a Solidity contract so the
 
 On stage, six volunteers form a stokvel committee with printed member cards. Card round-ups flow on chain, the month-end payout goes out through the Investec transfers API, a proof-of-reserves check catches a dishonest treasurer, a fuzzer finds a real bug in seconds, and a "stolen" card is recovered by a members' vote. There are no wallets and no crypto to buy, and the audience can follow every step on their own phones.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/demos-dark.svg"><img src="../../assets/headers/stokvel/demos-light.svg" alt="The eight demos" width="100%"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/the-eight-demos-dark.svg"><img src="../../assets/headers/stokvel/the-eight-demos-light.svg" alt="The eight demos" width="100%"></picture></h2>
 
 | # | Demo | What the room sees |
 |:-:|---|---|
@@ -45,7 +51,7 @@ On stage, six volunteers form a stokvel committee with printed member cards. Car
 | 7 | Vote | Members sign a gasless vote with their cards, and a timelock holds the result |
 | 8 | Stolen card | Social recovery moves a membership to a spare card |
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/takeaways-dark.svg"><img src="../../assets/headers/stokvel/takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/headers/stokvel/key-takeaways-dark.svg"><img src="../../assets/headers/stokvel/key-takeaways-light.svg" alt="Key takeaways" width="100%"></picture></h2>
 
 1. **The hybrid pattern.** Money stays in the bank, rules live on chain, and the relayer is a messenger only. The design is about what each part cannot do: the bank cannot know the rules, the contract cannot hold money or see the bank, and the relayer cannot pick a recipient, invent a balance or repeat a payment.
 2. **Security as code.** Idempotency, proof of reserves, invariants and timelocks, each one shown breaking and then holding. The contract has 76 tests, and four invariants hold through 10,000 random months on V2 while V1 breaks with a two-call reproduction.
